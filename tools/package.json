@@ -1,0 +1,8 @@
+{
+  "name": "profile-assets",
+  "private": true,
+  "type": "module",
+  "description": "Builds the static SVGs in ../assets. Not needed at runtime.",
+  "scripts": { "build": "node build-assets.mjs" },
+  "devDependencies": { "simple-icons": "16.35.0" }
+}

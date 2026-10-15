@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t d">
+<title id="t">Pit Stop Challenge</title>
+<desc id="d">Pit Stop Challenge — A timed pit-crew game with a live leaderboard. Built with React, Node.js, Express, MongoDB.</desc>
+<defs>
+  <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0F1422"/><stop offset="1" stop-color="#0A0D14"/>
+  </linearGradient>
+  <linearGradient id="p-edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#252F48"/>
+    <stop offset="1" stop-color="#5FD3E4" stop-opacity=".35"/>
+  </linearGradient>
+  <clipPath id="p-clip"><rect width="1000" height="250" rx="22"/></clipPath>
+  <radialGradient id="pg" cx="832" cy="120" r="230" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".3"/><stop offset="1" stop-color="#6B78FF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="pt" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".45"/><stop offset="1" stop-color="#A47BFF" stop-opacity=".2"/>
+  </linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#E9EDF7" fill-opacity=".08"/></pattern>
+  <linearGradient id="dfade" x1="0" x2="1"><stop offset=".45" stop-color="#000"/><stop offset=".8" stop-color="#fff"/></linearGradient>
+  <mask id="dmask"><rect width="1000" height="250" fill="url(#dfade)"/></mask>
+</defs>
+<g clip-path="url(#p-clip)"><rect width="1000" height="250" rx="22" fill="url(#p-bg)"/>
+  <rect width="1000" height="250" fill="url(#dots)" mask="url(#dmask)"/>
+  <rect width="1000" height="250" fill="url(#pg)"/>
+  <ellipse cx="832" cy="232" rx="120" ry="16" fill="#000" fill-opacity=".35"/>
+  <polygon points="736,176 832,224 832,240 736,192" fill="#1B2342" stroke="#6B78FF" stroke-opacity=".6"/>
+  <polygon points="832,224 928,176 928,192 832,240" fill="#121830" stroke="#6B78FF" stroke-opacity=".6"/>
+  <polygon points="832,128 928,176 832,224 736,176" fill="url(#pt)" stroke="#5FD3E4" stroke-opacity=".7"/>
+  <polygon points="832.0,128.0 856.0,140.0 832.0,152.0 808.0,140.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="784.0,152.0 808.0,164.0 784.0,176.0 760.0,164.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="832.0,152.0 856.0,164.0 832.0,176.0 808.0,164.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="784.0,176.0 808.0,188.0 784.0,200.0 760.0,188.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="880.0,152.0 904.0,164.0 880.0,176.0 856.0,164.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="832.0,176.0 856.0,188.0 832.0,200.0 808.0,188.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="880.0,176.0 904.0,188.0 880.0,200.0 856.0,188.0" fill="#E9EDF7" fill-opacity=".55"/><polygon points="832.0,200.0 856.0,212.0 832.0,224.0 808.0,212.0" fill="#E9EDF7" fill-opacity=".55"/>
+  <g transform="translate(832 98)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle r="38" fill="#0A0D14" fill-opacity=".85" stroke="#252F48" stroke-width="2"/>
+      <circle r="38" stroke="#5FD3E4" stroke-width="5" stroke-dasharray="179 60" transform="rotate(-90)"/>
+      <rect x="-8" y="-52" width="16" height="8" rx="2" fill="#6B78FF" stroke="none"/>
+      <line x1="0" y1="0" x2="16" y2="-20" stroke="#E9EDF7" stroke-width="4"/>
+      <circle r="4" fill="#E9EDF7" stroke="none"/></g></g>
+  <text x="48" y="66" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2.5" fill="#5FD3E4">FEATURED · FULL-STACK · BUILT FOR WCE ACM</text>
+  <text x="46" y="124" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#E9EDF7">Pit Stop Challenge</text>
+  <text x="48" y="160" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="19" fill="#8C96AD">A timed pit-crew game with a live leaderboard</text>
+  <rect x="48" y="188" width="68" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="82" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">React</text><rect x="126" y="188" width="83" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="167.5" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">Node.js</text><rect x="219" y="188" width="83" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="260.5" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">Express</text><rect x="312" y="188" width="83" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="353.5" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">MongoDB</text>
+</g><rect x=".75" y=".75" width="998.5" height="248.5" rx="21.5" fill="none" stroke="url(#p-edge)" stroke-width="1.5"/>
+</svg>

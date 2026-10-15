@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="28" viewBox="0 0 1000 28" role="img" aria-labelledby="t d">
+<title id="t">Section divider</title>
+<desc id="d">A thin gradient line with a small isometric node in the centre.</desc>
+<defs>
+  <linearGradient id="ln" x1="0" x2="1">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity="0"/><stop offset=".3" stop-color="#6B78FF" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#A47BFF" stop-opacity=".8"/><stop offset=".7" stop-color="#6B78FF" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#6B78FF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sh" x1="0" x2="1">
+    <stop offset="0" stop-color="#5FD3E4" stop-opacity="0"/><stop offset=".5" stop-color="#5FD3E4"/><stop offset="1" stop-color="#5FD3E4" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="strip"><rect x="0" y="13" width="1000" height="2"/></clipPath>
+</defs>
+<style>.sweep{animation:sweep 7s ease-in-out infinite}@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(1000px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="0" y="13.25" width="1000" height="1.5" fill="url(#ln)"/>
+<g clip-path="url(#strip)"><rect class="sweep" x="0" y="13" width="160" height="2" fill="url(#sh)" opacity=".8" transform="translate(-160 0)"/></g>
+<polygon points="500,8.5 511,14 500,19.5 489,14" fill="#0A0D14" stroke="#5FD3E4" stroke-width="1.5"/>
+<circle cx="466" cy="14" r="2" fill="#A47BFF"/><circle cx="534" cy="14" r="2" fill="#A47BFF"/>
+</svg>

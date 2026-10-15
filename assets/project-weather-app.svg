@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="t d">
+<title id="t">Weather App</title>
+<desc id="d">Weather App — Pick a city, get live conditions from OpenWeather. Built with HTML, CSS, JavaScript, OpenWeather API.</desc>
+<defs>
+  <linearGradient id="p-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0F1422"/><stop offset="1" stop-color="#0A0D14"/>
+  </linearGradient>
+  <linearGradient id="p-edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#252F48"/>
+    <stop offset="1" stop-color="#5FD3E4" stop-opacity=".35"/>
+  </linearGradient>
+  <clipPath id="p-clip"><rect width="1000" height="250" rx="22"/></clipPath>
+  <radialGradient id="pg" cx="832" cy="120" r="230" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".3"/><stop offset="1" stop-color="#6B78FF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="pt" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".45"/><stop offset="1" stop-color="#A47BFF" stop-opacity=".2"/>
+  </linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#E9EDF7" fill-opacity=".08"/></pattern>
+  <linearGradient id="dfade" x1="0" x2="1"><stop offset=".45" stop-color="#000"/><stop offset=".8" stop-color="#fff"/></linearGradient>
+  <mask id="dmask"><rect width="1000" height="250" fill="url(#dfade)"/></mask>
+</defs>
+<g clip-path="url(#p-clip)"><rect width="1000" height="250" rx="22" fill="url(#p-bg)"/>
+  <rect width="1000" height="250" fill="url(#dots)" mask="url(#dmask)"/>
+  <rect width="1000" height="250" fill="url(#pg)"/>
+  <ellipse cx="832" cy="232" rx="120" ry="16" fill="#000" fill-opacity=".35"/>
+  <polygon points="736,176 832,224 832,240 736,192" fill="#1B2342" stroke="#6B78FF" stroke-opacity=".6"/>
+  <polygon points="832,224 928,176 928,192 832,240" fill="#121830" stroke="#6B78FF" stroke-opacity=".6"/>
+  <polygon points="832,128 928,176 832,224 736,176" fill="url(#pt)" stroke="#5FD3E4" stroke-opacity=".7"/>
+  <g transform="translate(832 98)"><g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="16" cy="-20" r="20" fill="#5FD3E4" fill-opacity=".85" stroke="none"/>
+      <path d="M-40,22 a18,18 0 0 1 4,-35 a26,26 0 0 1 48,-2 a17,17 0 0 1 26,15 a16,16 0 0 1 -10,22 z" fill="#0A0D14" fill-opacity=".92" stroke="#E9EDF7" stroke-width="3"/>
+      <line x1="-22" y1="34" x2="-26" y2="44" stroke="#6B78FF" stroke-width="3"/><line x1="-2" y1="34" x2="-6" y2="44" stroke="#6B78FF" stroke-width="3"/><line x1="18" y1="34" x2="14" y2="44" stroke="#6B78FF" stroke-width="3"/></g></g>
+  <text x="48" y="66" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2.5" fill="#5FD3E4">API INTEGRATION</text>
+  <text x="46" y="124" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-1" fill="#E9EDF7">Weather App</text>
+  <text x="48" y="160" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="19" fill="#8C96AD">Pick a city, get live conditions from OpenWeather</text>
+  <rect x="48" y="188" width="60" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="78" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">HTML</text><rect x="118" y="188" width="52" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="144" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">CSS</text><rect x="180" y="188" width="107" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="233.5" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">JavaScript</text><rect x="297" y="188" width="147" height="30" rx="15" fill="#182035" stroke="#252F48"/>
+<text x="370.5" y="208" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#E9EDF7" fill-opacity=".85">OpenWeather API</text>
+</g><rect x=".75" y=".75" width="998.5" height="248.5" rx="21.5" fill="none" stroke="url(#p-edge)" stroke-width="1.5"/>
+</svg>

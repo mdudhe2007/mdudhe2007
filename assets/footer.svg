@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="t d">
+<title id="t">Footer</title>
+<desc id="d">Thanks for stopping by — Maharudra Dudhe, @mdudhe2007.</desc>
+<defs>
+  <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0F1422"/><stop offset="1" stop-color="#0A0D14"/>
+  </linearGradient>
+  <linearGradient id="f-edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".55"/>
+    <stop offset=".5" stop-color="#252F48"/>
+    <stop offset="1" stop-color="#5FD3E4" stop-opacity=".35"/>
+  </linearGradient>
+  <clipPath id="f-clip"><rect width="1000" height="150" rx="22"/></clipPath>
+  <radialGradient id="fg" cx="500" cy="40" r="300" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#6B78FF" stop-opacity=".22"/><stop offset="1" stop-color="#6B78FF" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<g clip-path="url(#f-clip)"><rect width="1000" height="150" rx="22" fill="url(#f-bg)"/><rect width="1000" height="150" fill="url(#fg)"/>
+<polygon points="474,76 500,89 500,94 474,81" fill="#1B2342"/><polygon points="500,89 526,76 526,81 500,94" fill="#121830"/><polygon points="500,63 526,76 500,89 474,76" fill="#6B78FF" fill-opacity=".4" stroke="#6B78FF" stroke-opacity=".7"/><polygon points="474,54 500,67 500,72 474,59" fill="#1B2342"/><polygon points="500,67 526,54 526,59 500,72" fill="#121830"/><polygon points="500,41 526,54 500,67 474,54" fill="#6B78FF" fill-opacity=".4" stroke="#6B78FF" stroke-opacity=".7"/><polygon points="474,32 500,45 500,50 474,37" fill="#1B2342"/><polygon points="500,45 526,32 526,37 500,50" fill="#121830"/><polygon points="500,19 526,32 500,45 474,32" fill="#5FD3E4" fill-opacity=".55" stroke="#6B78FF" stroke-opacity=".7"/>
+<text x="500" y="112" text-anchor="middle" font-family="'JetBrains Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" fill="#E9EDF7"><tspan fill="#5FD3E4">$</tspan> git commit -m "thanks for stopping by"</text>
+<text x="500" y="134" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Roboto, Arial, sans-serif" font-size="13" letter-spacing="1" fill="#5B6580">MAHARUDRA DUDHE  ·  @mdudhe2007</text>
+</g><rect x=".75" y=".75" width="998.5" height="148.5" rx="21.5" fill="none" stroke="url(#f-edge)" stroke-width="1.5"/>
+</svg>
